@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STEL NOTE • 게임 다운로드</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 76% 28%,#252551,transparent 50%),#080d20;color:#f8faff;font:16px/1.6 "Apple SD Gothic Neo","Malgun Gothic",sans-serif}main{width:min(940px,90%);margin:auto;padding:4vh 0}header,footer,.row{display:flex;align-items:center;justify-content:space-between}header,footer{font-size:13px;color:#b5bfde}header b{letter-spacing:3px;color:white}a{color:inherit;text-underline-offset:4px}.hero{position:relative;padding:80px 0 48px;isolation:isolate}.sky{position:absolute;z-index:-1;right:-4%;top:0;width:57%;height:100%;overflow:visible}h1{font:italic 1000 clamp(42px,8.7vw,94px)/1 Arial,sans-serif;letter-spacing:-.075em;margin:16px 0}h1 span{color:#99dfff}small{color:#a7dafa;letter-spacing:3px;font-weight:bold}.hero p{font-size:18px;color:#c2cce6;margin:12px 0}section{display:grid;grid-template-columns:1fr 1fr;gap:20px}article{border:1px solid #ffffff26;background:linear-gradient(135deg,#202e50eb,#121a34ed);border-radius:24px;padding:28px}article+article{background:linear-gradient(135deg,#302950eb,#171932ed);--accent:#cabaFF}h2{margin:0;font:700 27px Arial}article p{color:#c2cce6;font-size:14px;margin:12px 0 24px}.v{color:var(--accent,#96e6ff);font-size:14px}.btn{display:block;text-align:center;background:var(--accent,#96e6ff);color:#10182b;padding:14px;border-radius:13px;text-decoration:none;font-weight:800;transition:.2s}.btn[href]:hover{filter:brightness(1.12);transform:translateY(-2px)}.btn:not([href]){background:#ffffff0e;color:#c4c5dd}footer{margin-top:30px;gap:20px}#status{font-size:14px;color:#ffdbae}button{background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer}body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#c6dfff55 1px,transparent 1.4px),radial-gradient(#ffffff42 1px,transparent 1.2px);background-size:131px 113px,83px 149px;background-position:10px 14px,37px 50px;z-index:-2}@media(max-width:680px){section{grid-template-columns:1fr}.hero{padding:60px 0 26px}.sky{opacity:.65;top:-25px}article{padding:22px}.hero p{font-size:15px}footer{flex-wrap:wrap}}
+</style>
+<main><header><b>✦ STEL NOTE</b><a id="all">전체 릴리스 ↗</a></header>
+<div class="hero"><svg class="sky" viewBox="0 0 480 290" aria-hidden="true">
+<defs><radialGradient id="g" cx=".28" cy=".08" r=".95"><stop stop-color="#d2faff"/><stop offset=".25" stop-color="#7b9eff"/><stop offset=".6" stop-color="#5643af"/><stop offset="1" stop-color="#121332"/></radialGradient><path id="star" d="M0 -15Q1 -1 12 0Q1 1 0 15Q-1 1 -12 0Q-1 -1 0 -15" fill="#fff"/></defs>
+<g transform="rotate(-23 295 145)" fill="none" stroke="#acabff"><ellipse cx="295" cy="145" rx="194" ry="46" opacity=".4"/><ellipse cx="295" cy="145" rx="168" ry="35"/><circle cx="295" cy="145" r="96" fill="url(#g)"/><path d="M127 145a168 35 0 0 0 336 0" stroke="#cbeaff" stroke-width="3"/><path d="M101 145a194 46 0 0 0 388 0" opacity=".6"/></g><use href="#star" x="166" y="69"/><use href="#star" x="428" y="169"/><circle fill="#a5ebff" cx="150" cy="237" r="5"/></svg>
+<small>4 KEY RHYTHM GAME</small><h1>STEL <span>NOTE</span></h1><p>스텔라이브 팬 리듬게임 다운로드</p></div>
+<section>
+<article><div class="row"><h2>Windows</h2><b class="v"></b></div><p>압축을 풀고 STEL NOTE.exe를 실행하세요.</p><a class="btn">최신 버전 확인 중…</a></article>
+<article><div class="row"><h2>Mac</h2><b class="v"></b></div><p>Apple Silicon 전용 · 앱을 응용 프로그램으로 옮겨 주세요.</p><a class="btn">최신 버전 확인 중…</a></article>
+</section><div role="status" id="status"></div>
+<footer>STEL NOTE · 비공식 팬게임<a href="https://cafe.naver.com/f-e/cafes/29424353/articles/1166592">게임 소개와 조작법 ↗</a></footer></main>
+<script>
+const repo='createsw-freaksarcade/STEL-NOTE-releases',base='https://github.com/'+repo+'/releases';
+document.querySelector('#all').href=base;
+function pick(rows,mac){
+ const list=[];
+ for(const r of rows){
+ const m=r.tag_name.match(mac?/^STEL\.NOTE\.macOS\.(\d+\.\d+\.\d+)$/:/^STEL\.NOTE\.(\d+\.\d+\.\d+)$/);
+ if(!m||r.draft||(!mac&&r.prerelease))continue;
+ const name='STEL.NOTE.'+(mac?'macOS.':'')+m[1]+'.zip';
+ const a=r.assets.find(x=>x.name===name&&x.state==='uploaded'&&x.size>0&&x.browser_download_url.startsWith(base+'/download/'+r.tag_name+'/'));
+ if(a)list.push({v:m[1],a});
+ }
+ return list.sort((x,y)=>y.v.localeCompare(x.v,'en',{numeric:true}))[0];
+}
+async function refresh(){
+ const msg=document.querySelector('#status'),cards=document.querySelectorAll('article');
+ try{
+ let rows=[];
+ for(let page=1;page<=10;page++){
+ const res=await fetch('https://api.github.com/repos/'+repo+'/releases?per_page=100&page='+page,{cache:'no-store',signal:AbortSignal.timeout(12000)});
+ if(!res.ok)throw Error();
+ const batch=await res.json();rows.push(...batch);
+ if(batch.length<100)break;
+ }
+ cards.forEach((card,i)=>{
+ const item=pick(rows,i===1),link=card.querySelector('.btn');
+ if(!item){link.removeAttribute('href');link.textContent='배포 준비 중';return}
+ card.querySelector('.v').textContent='v'+item.v;
+ link.href=item.a.browser_download_url;
+ link.textContent='↓  ZIP 다운로드  ·  '+Math.ceil(item.a.size/1e6)+' MB';
+ });
+ msg.textContent='';
+ }catch{
+ cards.forEach(c=>{const a=c.querySelector('.btn');a.href=base;a.textContent='GitHub에서 파일 보기 ↗'});
+ msg.innerHTML='최신 버전을 확인할 수 없어요. <button>다시 시도</button>';
+ msg.querySelector('button').onclick=refresh;
+ }
+}
+refresh();
+</script></html>
