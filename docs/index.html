@@ -5,7 +5,7 @@
 header,footer,article,nav,.brand,.btn{display:flex;align-items:center}header,footer{justify-content:space-between;height:68px;font-size:14px}header{border-bottom:1px solid #ffffff25}nav{gap:32px}a{color:inherit;text-decoration:none}nav a:hover,footer a:hover{color:#bdb1ff}.brand{font:bold italic 20px Arial;letter-spacing:-1px;gap:10px}.brand svg{width:34px}section{margin:auto 0;width:min(510px,46vw);padding:3vh 0}small,footer{font:600 11px monospace;letter-spacing:2px;color:#bfb8fd}small:before{content:'';display:inline-block;width:34px;height:2px;background:currentColor;vertical-align:middle;margin-right:14px}h1{font:1000 clamp(90px,min(11.7vw,17vh),175px)/.81 'Arial Black',Arial,sans-serif;letter-spacing:-.055em;margin:32px 0 24px;transform:skew(-10deg);width:fit-content;-webkit-text-stroke:.027em}h1 span{color:#b9b2ff}p{color:#d3d3e8;font-size:17px;margin:0 0 36px;letter-spacing:-.6px}
 article{background:#ffffff0a;border:1px solid #ffffff27;margin:10px 0;border-radius:16px;padding:17px 18px;gap:16px;backdrop-filter:blur(15px)}article svg{width:25px;fill:currentColor}h2{font-size:19px;margin:0 0 4px}article div{font-size:12px;color:#aaaac8}h2{color:white}.btn{margin-left:auto;padding:14px 20px;border-radius:10px;font-weight:bold;font-size:14px;background:#bfb7ff;color:#101028;gap:12px;transition:.2s}.btn[href]:hover{background:#e2dcff;transform:translateY(-2px)}.btn:not([href]){background:#ffffff09;color:#bab9cf}.btn[href]:after{content:'↓';font-size:18px;line-height:14px}footer{border-top:1px solid #ffffff20;color:#999bb8;font-size:10px}footer a{letter-spacing:0;font:14px Arial}button{background:transparent;color:white;border:0;text-decoration:underline;cursor:pointer}
 .art{position:absolute;z-index:-1;top:50%;aspect-ratio:1;transform:translateY(-50%);width:46vw;left:51%;display:grid;place-items:center;background:radial-gradient(closest-side,#8791ff4d,transparent)}.art svg{width:67%;position:relative;z-index:1}.art:before,.art:after{content:"";position:absolute;inset:15% 0;border:1px solid #bebeff42;border-radius:50%;transform:rotate(-28deg) scaleY(.65)}.art:after{transform:rotate(23deg) scaleY(.95);border-style:dashed;opacity:.4}.stars{position:absolute;inset:0;z-index:-2}@media(max-width:780px){main{padding:0 5vw}section{width:100%;padding:60px 0 32px}header,footer{height:68px;font-size:12px}nav{gap:15px}.brand{font-size:15px}.brand svg{width:25px}.art{width:48vw;left:51%;top:225px}h1{font-size:17vw}p{margin:32px 0 30px;font-size:14px;text-shadow:0 1px 6px #000}article{padding:14px;gap:10px;background:#16172cdd}.btn{padding:13px;font-size:13px}footer{font-size:9px;letter-spacing:1px}h2{font-size:17px}small{letter-spacing:1px;font-size:10px}}
-@media(max-width:480px){article div{font-size:10px}.btn{padding:12px 10px;gap:5px}footer{letter-spacing:0}.art{top:max(218px,calc(50svh - 39vw + 16px));left:51%}}  .art i{position:absolute;left:16%;top:24%;color:white;text-shadow:0 0 10px #bcbaff;font:28px Arial}.art i+i{left:78%;top:61%;font-size:18px}</style>
+@media(max-width:480px){article div{font-size:10px}.btn{padding:12px 10px;gap:5px}footer{letter-spacing:0}.art{top:max(218px,calc(50svh - 39vw + 16px));left:51%}}  .art i{position:absolute;left:16%;top:24%;color:white;text-shadow:0 0 10px #bcbaff;font:28px Arial}.art i+i{left:78%;top:61%;font-size:18px}h2 em{font:600 11px Arial;color:#aaf2d8;vertical-align:middle}article svg,.btn{flex-shrink:0}@media(max-width:410px){article{padding:14px 10px;gap:8px}article h2{font-size:16px}}</style>
 <main><svg width="0" height="0" style="position:absolute"><symbol id="logo" viewBox="0 0 60 48"><path fill="#beb6ff" d="M0 38 16 9h8L8 38zm14 0L30 9h8L22 38zM46 0Q43 21 26 23q17 2 15 24 4-21 19-24Q43 21 46 0"/></symbol></svg>
 <div class="stars"></div><header><div class="brand"><svg viewBox="0 0 60 48"><use href="#logo"/></svg>STEL NOTE</div><nav><a href="https://cafe.naver.com/f-e/cafes/29424353/articles/1166592">게임 소개 ↗</a><a id="all">릴리스 ↗</a></nav></header>
 <div class="art"><i>✦</i><i>✦</i><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" aria-label="STEL NOTE" role="img">
@@ -20,19 +20,23 @@ article{background:#ffffff0a;border:1px solid #ffffff27;margin:10px 0;border-rad
 <path fill="white" d="M228 10C229 78 244 104 311 114L211 117L111 119C181 111 205 81 228 10Z"/>
 </svg></div><section><small>4 KEY RHYTHM GAME</small><h1>STEL<br><span>NOTE</span></h1><p>스텔라이브 비공식 팬 리듬게임</p>
 <article><svg viewBox="0 0 24 24"><path d="M1 1h10v10H1zm12 0h10v10H13zM1 13h10v10H1zm12 0h10v10H13z"/></svg><div><h2>Windows</h2><span class="v">PC</span></div><a class="btn">확인 중…</a></article>
-<article><svg viewBox="0 0 24 24"><path d="M16 0q0 5-5 6 0-5 5-6M21 8q-5-4-9-1C2 2-1 15 7 23c2 2 4-1 6-1s4 3 6 0l3-5q-7-4-1-9"/></svg><div><h2>macOS</h2><span class="v">Apple Silicon</span></div><a class="btn">확인 중…</a></article><div id="status" role="status"></div></section>
+<article><svg viewBox="0 0 24 24"><path d="M16 0q0 5-5 6 0-5 5-6M21 8q-5-4-9-1C2 2-1 15 7 23c2 2 4-1 6-1s4 3 6 0l3-5q-7-4-1-9"/></svg><div><h2>macOS</h2><span class="v">Apple Silicon</span></div><a class="btn">확인 중…</a></article>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 18c.2-3.9 2.3-7.2 5.6-9L4.5 5.4a.65.65 0 0 1 1.1-.7l2.2 3.7a11.5 11.5 0 0 1 8.4 0l2.2-3.7a.65.65 0 0 1 1.1.7L17.4 9c3.3 1.8 5.4 5.1 5.6 9Z"/><g fill="#14142c"><circle cx="7" cy="14" r="1.15"/><circle cx="17" cy="14" r="1.15"/></g></svg><div><h2>Android <em>베타</em></h2><span class="v">APK</span></div><a class="btn">확인 중…</a></article><div id="status" role="status"></div></section>
 <footer>STEL NOTE &nbsp; / &nbsp; UNOFFICIAL FAN GAME<a href="https://cafe.naver.com/f-e/cafes/29424353/articles/1166592">조작법 보기 ↗</a></footer></main>
 <script>
 document.querySelector('.stars').style.boxShadow='none';
 const dust=document.createElement('div');dust.style.cssText='width:1px;height:1px;box-shadow:'+Array.from({length:220},()=>Math.random()*100+'vw '+Math.random()*100+'vh 0 '+Math.random()*.65+'px #dadfff70').join(',');document.querySelector('.stars').append(dust);
 const repo='createsw-freaksarcade/STEL-NOTE-releases',base='https://github.com/'+repo+'/releases';
 document.querySelector('#all').href=base;
-function pick(rows,mac){
+function pick(rows,index){
+ const prefix=['STEL.NOTE.','STEL.NOTE.macOS.','STEL.NOTE.Android.'][index];
+ const android=index===2;
  const list=[];
  for(const r of rows){
- const m=r.tag_name.match(mac?/^STEL\.NOTE\.macOS\.(\d+\.\d+\.\d+)$/:/^STEL\.NOTE\.(\d+\.\d+\.\d+)$/);
- if(!m||r.draft||(!mac&&r.prerelease))continue;
- const name='STEL.NOTE.'+(mac?'macOS.':'')+m[1]+'.zip';
+ if(!r.tag_name.startsWith(prefix)||r.draft||(index===0&&r.prerelease))continue;
+ const m=r.tag_name.slice(prefix.length).match(/^(\d+\.\d+\.\d+)$/);
+ if(!m)continue;
+ const name=r.tag_name+(android?'.apk':'.zip');
  const a=r.assets.find(x=>x.name===name&&x.state==='uploaded'&&x.size>0&&x.browser_download_url.startsWith(base+'/download/'+r.tag_name+'/'));
  if(a)list.push({v:m[1],a});
  }
@@ -49,9 +53,9 @@ async function refresh(){
  if(batch.length<100)break;
  }
  cards.forEach((card,i)=>{
- const item=pick(rows,i===1),link=card.querySelector('.btn');
+ const item=pick(rows,i),link=card.querySelector('.btn');
  if(!item){link.removeAttribute('href');link.textContent='배포 준비 중';return}
- card.querySelector('.v').textContent=(i?'Apple Silicon · ':'')+'v'+item.v+' · '+Math.ceil(item.a.size/1e6)+' MB';
+ card.querySelector('.v').textContent=(['','Apple Silicon · ','APK · '][i])+'v'+item.v+' · '+Math.ceil(item.a.size/1e6)+' MB';
  link.href=item.a.browser_download_url;
  link.textContent='다운로드';
  });
