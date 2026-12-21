@@ -1,0 +1,44 @@
+[
+  {
+    "tag_name": "STEL.NOTE.0.0.11",
+    "prerelease": false,
+    "draft": false,
+    "assets": [
+      {
+        "name": "STEL.NOTE.0.0.11.zip",
+        "size": 847457577,
+        "state": "uploaded",
+        "digest": "sha256:90648f3ffa517fd69e522d451593ed5b7f1681328f8d9b20c552c716c17ce756",
+        "browser_download_url": "https://github.com/createsw-freaksarcade/STEL-NOTE-releases/releases/download/STEL.NOTE.0.0.11/STEL.NOTE.0.0.11.zip"
+      }
+    ]
+  },
+  {
+    "tag_name": "STEL.NOTE.macOS.0.0.13",
+    "prerelease": true,
+    "draft": false,
+    "assets": [
+      {
+        "name": "STEL.NOTE.macOS.0.0.13.zip",
+        "size": 818400890,
+        "state": "uploaded",
+        "digest": "sha256:a213742fae36017826ab83875afb638de3ac67a4fa8573a2bbf23ae930990d66",
+        "browser_download_url": "https://github.com/createsw-freaksarcade/STEL-NOTE-releases/releases/download/STEL.NOTE.macOS.0.0.13/STEL.NOTE.macOS.0.0.13.zip"
+      }
+    ]
+  },
+  {
+    "tag_name": "STEL.NOTE.Android.1.0.4",
+    "prerelease": true,
+    "draft": false,
+    "assets": [
+      {
+        "name": "STEL.NOTE.Android.1.0.4.apk",
+        "size": 167302826,
+        "state": "uploaded",
+        "digest": "sha256:4c05122ab02586db200d82d17365a296868de92523267cb1026432e36090f792",
+        "browser_download_url": "https://github.com/createsw-freaksarcade/STEL-NOTE-releases/releases/download/STEL.NOTE.Android.1.0.4/STEL.NOTE.Android.1.0.4.apk"
+      }
+    ]
+  }
+]
