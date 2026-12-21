@@ -28,16 +28,16 @@
     ]
   },
   {
-    "tag_name": "STEL.NOTE.Android.1.0.5",
+    "tag_name": "STEL.NOTE.Android.1.0.6",
     "prerelease": true,
     "draft": false,
     "assets": [
       {
-        "name": "STEL.NOTE.Android.1.0.5.apk",
+        "name": "STEL.NOTE.Android.1.0.6.apk",
         "size": 167302826,
         "state": "uploaded",
-        "digest": "sha256:3087556465caf1d678b421dc3a6b3fe09c8ab6f229785db6f074c56bd30b540e",
-        "browser_download_url": "https://github.com/createsw-freaksarcade/STEL-NOTE-releases/releases/download/STEL.NOTE.Android.1.0.5/STEL.NOTE.Android.1.0.5.apk"
+        "digest": "sha256:5604da1b48c0ed82a8bdc602fcd1f7e16a61010310eddc56c8998b4184878166",
+        "browser_download_url": "https://github.com/createsw-freaksarcade/STEL-NOTE-releases/releases/download/STEL.NOTE.Android.1.0.6/STEL.NOTE.Android.1.0.6.apk"
       }
     ]
   }
